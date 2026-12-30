@@ -13,7 +13,11 @@ We do not collect any data. The app has no account, no server of ours, no advert
 - Your notes, their earlier versions, the trash and your settings. They are files on your device, shared only between the app and its widgets. They can be part of your device backup.
 - A short report from each widget: which note it was given to show, which version, and when. It stays on your device.
 
-A note that you show in a widget can be read by anyone who sees your screen, also on the Lock Screen.
+Reminders are set on your device by the system's own notifications. Times and prices in a note are read on your device. Nothing of it is sent to us.
+
+If you add a line with Siri, Apple handles your voice under its own privacy policy, and the words come to the app on your device.
+
+A note that you show in a widget can be read by anyone who sees your screen, also on the Lock Screen. A reminder shows the first words of its note.
 
 ## iCloud
 
